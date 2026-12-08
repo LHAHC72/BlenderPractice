@@ -1,0 +1,21 @@
+# Blender 자동 백업 파일 (.blend1, .blend2 ...)
+*.blend[0-9]
+*.blend[0-9][0-9]
+
+# Blender 임시/크래시 파일
+*.blend@
+quit.blend
+*.crash.txt
+
+# 렌더 캐시 / 베이크 캐시
+blendcache_*/
+cache/
+
+# 3ds Max 자동 백업 / 임시 파일
+*.bak
+*.max.bak
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
